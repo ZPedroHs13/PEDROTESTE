@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+followups.db
+.venv/
